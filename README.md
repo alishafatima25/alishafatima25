@@ -41,7 +41,7 @@ Projects I have worked on across backend, frontend, dashboards and integrations:
 
 ### VGA
 
-| Project | What it does | Link |
+| Project | Description | Link |
 |---|---|---|
 | **Vetrinaa** | Multi-vendor fashion marketplace with AI virtual try-on | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/vetrinaa/id6799643677) |
 | **Carelink** | AI health companion: symptom checker, health chat and lab report summaries | [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.vga.carelink) |
