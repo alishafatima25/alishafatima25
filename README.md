@@ -62,7 +62,7 @@ Projects I have worked on across backend, frontend, dashboards and integrations:
 
 ### Tekxai
 
-| Project | What it does | Link |
+| Project | Description | Link |
 |---|---|---|
 | **TripSlice** | Collaborative group trip planning with AI itineraries and budgeting | [![Website](https://img.shields.io/badge/Website-6D28D9?style=flat-square&logo=googlechrome&logoColor=white)](https://tripslice.app/) |
 | **Loadout** | Marketplace for surplus construction materials | [![Website](https://img.shields.io/badge/Website-6D28D9?style=flat-square&logo=googlechrome&logoColor=white)](https://www.loadout-marketplace.com/) |
@@ -72,7 +72,7 @@ Projects I have worked on across backend, frontend, dashboards and integrations:
 
 ### RenesisTech
 
-| Project | What it does | Link |
+| Project | Description | Link |
 |---|---|---|
 | **Good SaMerits** | Employee appreciation and rewards app | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6740625023) |
 | **AI Thumbnail Generator** | Generates thumbnails with AI | — |
@@ -86,3 +86,4 @@ BS Computer Science, Government College University Faisalabad (2018 – 2022)
 ## 📫 Let's Connect
 ![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-6D28D9?style=for-the-badge)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alishafatima60a25)
+[![Email](https://img.shields.io/badge/Portfolio-Coming_Soon-6D28D9?style=for-the-badge)](alisha.fatima502@gmail.com)
